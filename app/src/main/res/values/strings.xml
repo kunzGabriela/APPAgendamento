@@ -1,0 +1,14 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">Sistema de Agendamento</string>
+
+    <string-array name="spSituacaoAtendimento">
+        <item>Selecione a situação</item>
+        <item>Realizado conforme o previsto</item>
+        <item>Realizado parcialmente</item>
+        <item>Estudante não compareceu</item>
+        <item>Atendimento não realizado</item>
+        <item>Cancelado</item>
+    </string-array>
+
+</resources>

@@ -1,0 +1,160 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    xmlns:tools="http://schemas.android.com/tools"
+    android:id="@+id/main"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:background="#FFFFFF"
+    android:gravity="center_horizontal"
+    android:orientation="vertical"
+    android:padding="20dp"
+    tools:context=".Tela_cadastroAluno">
+
+    <ImageView
+        android:layout_width="140dp"
+        android:layout_height="140dp"
+        android:contentDescription="Logo do sistema"
+        android:scaleType="fitCenter"
+        android:src="@drawable/logo" />
+
+    <TextView
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:layout_marginTop="40dp"
+        android:layout_marginStart="25dp"
+        android:layout_marginEnd="25dp"
+        android:text="Cadastrar aluno"
+        android:textColor="#202020"
+        android:textSize="26sp"
+        android:textStyle="bold" />
+
+    <TextView
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:layout_marginStart="25dp"
+        android:layout_marginEnd="25dp"
+        android:layout_marginTop="10dp"
+        android:text="Nome completo"
+        android:textColor="#202020"
+        android:textSize="16sp" />
+
+    <EditText
+        android:id="@+id/edtNomeAluno"
+        android:layout_width="match_parent"
+        android:layout_marginStart="25dp"
+        android:layout_marginEnd="25dp"
+        android:layout_height="45dp"
+        android:hint="Digite seu nome completo"
+        android:padding="10dp"
+        android:singleLine="true"
+        android:textSize="16sp"/>
+
+    <TextView
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:layout_marginStart="25dp"
+        android:layout_marginEnd="25dp"
+        android:layout_marginTop="8dp"
+        android:text="Identificação institucional (Matrícula)"
+        android:textColor="#202020"
+        android:textSize="16sp" />
+
+    <EditText
+        android:id="@+id/edtMatricula"
+        android:layout_width="match_parent"
+        android:layout_marginStart="25dp"
+        android:layout_marginEnd="25dp"
+        android:layout_height="45dp"
+        android:hint="Matrícula"
+        android:inputType="text"
+        android:padding="10dp"
+        android:singleLine="true"
+        android:textSize="16sp" />
+
+    <TextView
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:layout_marginStart="25dp"
+        android:layout_marginEnd="25dp"
+        android:layout_marginTop="8dp"
+        android:text="E-mail institucional"
+        android:textColor="#202020"
+        android:textSize="16sp" />
+
+    <EditText
+        android:id="@+id/edtEmailAluno"
+        android:layout_width="match_parent"
+        android:layout_marginStart="25dp"
+        android:layout_marginEnd="25dp"
+        android:layout_height="45dp"
+        android:hint="nome@iffarroupilha.edu.br"
+        android:inputType="textEmailAddress"
+        android:padding="10dp"
+        android:singleLine="true"
+        android:textSize="16sp"/>
+
+    <TextView
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:layout_marginStart="25dp"
+        android:layout_marginEnd="25dp"
+        android:layout_marginTop="8dp"
+        android:text="Data de nascimento"
+        android:textColor="#202020"
+        android:textSize="16sp" />
+
+    <EditText
+        android:id="@+id/edtDataNascimento"
+        android:layout_width="match_parent"
+        android:layout_marginStart="25dp"
+        android:layout_marginEnd="25dp"
+        android:layout_height="45dp"
+        android:hint="dd/mm/aaaa"
+        android:inputType="date"
+        android:padding="10dp"
+        android:singleLine="true"
+        android:textSize="16sp" />
+
+    <TextView
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:layout_marginStart="25dp"
+        android:layout_marginEnd="25dp"
+        android:layout_marginTop="8dp"
+        android:text="Curso"
+        android:textColor="#202020"
+        android:textSize="16sp" />
+
+    <Spinner
+        android:id="@+id/spCurso"
+        android:layout_width="match_parent"
+        android:layout_marginStart="25dp"
+        android:layout_marginEnd="25dp"
+        android:layout_height="45dp"
+        android:text="Selecione o curso"/>
+
+    <Button
+        android:id="@+id/btCadastrarAluno"
+        android:layout_width="322dp"
+        android:layout_height="48dp"
+        android:layout_marginTop="15dp"
+        android:backgroundTint="#1D74BF"
+        android:text="Cadastrar"
+        android:textColor="#FFFFFF"
+        android:textSize="18sp" />
+
+    <Button
+        android:id="@+id/btVoltar"
+        android:layout_width="182dp"
+        android:layout_height="wrap_content"
+        android:layout_marginTop="8dp"
+        android:backgroundTint="#E6E6E6"
+        android:clickable="true"
+        android:focusable="true"
+        android:text="Voltar"
+        android:textColor="#18379E"
+        android:textSize="16sp" />
+
+
+</LinearLayout>

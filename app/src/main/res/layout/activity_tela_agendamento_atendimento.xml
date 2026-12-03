@@ -1,0 +1,227 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    xmlns:tools="http://schemas.android.com/tools"
+    android:id="@+id/main"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:background="#F5F8FC"
+    android:orientation="vertical"
+    android:paddingTop="20dp"
+    tools:context=".Tela_agendamentoAtendimento">
+
+    <ScrollView
+        android:layout_width="match_parent"
+        android:layout_height="0dp"
+        android:layout_weight="1"
+        android:padding="10dp">
+
+    <LinearLayout
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:orientation="vertical"
+        android:padding="0dp">
+
+    <TextView
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:layout_marginBottom="40dp"
+        android:gravity="center"
+        android:text="Novo agendamento"
+        android:textColor="#202020"
+        android:textSize="28sp"
+        android:layout_marginTop="10dp"
+        android:textStyle="bold" />
+
+    <TextView
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:text="Estudante participante"
+        android:textSize="16sp"
+        android:textColor="#000000" />
+
+    <Spinner
+        android:id="@+id/spAluno"
+        android:layout_width="match_parent"
+        android:layout_height="45dp"
+        android:backgroundTint="#182666"
+        android:textSize="15sp"/>
+
+    <TextView
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:text="Data"
+        android:textSize="16sp"
+        android:textColor="#000000"
+        android:layout_marginTop="10dp" />
+
+    <EditText
+        android:id="@+id/edtData"
+        android:layout_width="match_parent"
+        android:layout_height="45dp"
+        android:hint="DD/MM/AAAA"
+        android:textSize="15sp"
+        android:inputType="date"
+        android:padding="10dp"
+        android:singleLine="true"/>
+
+    <TextView
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:text="Horário"
+        android:textSize="16sp"
+        android:textColor="#000000"
+        android:layout_marginTop="10dp" />
+
+    <EditText
+        android:id="@+id/edtHorario"
+        android:layout_width="match_parent"
+        android:layout_height="45dp"
+        android:hint="HH:MM"
+        android:textSize="15sp"
+        android:inputType="time"
+        android:padding="10dp"
+        android:singleLine="true"/>
+
+    <TextView
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:text="Duração prevista"
+        android:textSize="16sp"
+        android:textColor="#000000"
+        android:layout_marginTop="10dp" />
+
+    <Spinner
+        android:id="@+id/spDuracao"
+        android:layout_width="match_parent"
+        android:layout_height="45dp"
+        android:backgroundTint="#182666"
+        android:textSize="15sp"/>
+
+    <TextView
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:text="Disciplina (opcional)"
+        android:textSize="16sp"
+        android:textColor="#000000"
+        android:layout_marginTop="10dp" />
+
+    <EditText
+        android:id="@+id/edtDisciplina"
+        android:layout_width="match_parent"
+        android:layout_height="45dp"
+        android:hint="Digite a disciplina"
+        android:textSize="15sp"
+        android:padding="10dp"
+        android:singleLine="true"/>
+
+    <TextView
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:text="Tipo de atendimento"
+        android:textSize="16sp"
+        android:textColor="#000000"
+        android:layout_marginTop="10dp" />
+
+    <Spinner
+        android:id="@+id/spTipo"
+        android:layout_width="match_parent"
+        android:layout_height="45dp"
+        android:backgroundTint="#182666"
+        android:textSize="15sp"/>
+
+    <TextView
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:text="Modalidade"
+        android:textSize="16sp"
+        android:textColor="#000000"
+        android:layout_marginTop="10dp" />
+
+    <Spinner
+        android:id="@+id/spModalidade"
+        android:layout_width="match_parent"
+        android:layout_height="45dp"
+        android:backgroundTint="#182666"
+        android:textSize="15sp"/>
+
+    <TextView
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:text="Local ou link de acesso"
+        android:textSize="16sp"
+        android:textColor="#000000"
+        android:layout_marginTop="10dp" />
+
+    <EditText
+        android:id="@+id/edtLocalLink"
+        android:layout_width="match_parent"
+        android:layout_height="45dp"
+        android:hint="Sala ou link do Meet"
+        android:textSize="15sp"
+        android:padding="10dp"
+        android:singleLine="true"  />
+
+    <TextView
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:text="Descrição ou objetivo"
+        android:textSize="16sp"
+        android:textColor="#000000"
+        android:layout_marginTop="10dp" />
+
+    <EditText
+        android:id="@+id/edtDescricao"
+        android:layout_width="match_parent"
+        android:layout_height="80dp"
+        android:hint="Descreva o objetivo do atendimento"
+        android:textSize="15sp"
+        android:gravity="top"
+        android:inputType="textMultiLine" />
+
+    <TextView
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:text="Observações iniciais (opcional)"
+        android:textSize="16sp"
+        android:textColor="#000000"
+        android:layout_marginTop="10dp" />
+
+    <EditText
+        android:id="@+id/edtObservacoes"
+        android:layout_width="match_parent"
+        android:layout_height="80dp"
+        android:hint="Observações"
+        android:textSize="15sp"
+        android:gravity="top"
+        android:inputType="textMultiLine" />
+
+        <Button
+            android:id="@+id/btConfirmarAgendamento"
+            android:layout_width="349dp"
+            android:layout_height="wrap_content"
+            android:layout_gravity="center_horizontal"
+            android:layout_marginTop="15dp"
+            android:backgroundTint="#1D74BF"
+            android:text="Confirmar agendamento"
+            android:textAllCaps="false"
+            android:textColor="#FFFFFF"
+            android:textSize="18sp" />
+
+        <Button
+            android:id="@+id/btVoltarInicio"
+            android:layout_width="230dp"
+            android:layout_height="wrap_content"
+            android:layout_gravity="center_horizontal"
+            android:layout_marginTop="15dp"
+            android:backgroundTint="#D9D9D9"
+            android:text="Voltar ao início"
+            android:textColor="#18379E"
+            android:textSize="16sp" />
+
+
+
+    </LinearLayout>
+    </ScrollView>
+
+</LinearLayout>

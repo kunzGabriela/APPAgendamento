@@ -1,0 +1,161 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    xmlns:tools="http://schemas.android.com/tools"
+    android:id="@+id/main"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:background="#FFFFFF"
+    android:gravity="center_horizontal"
+    android:orientation="vertical"
+    android:padding="20dp"
+    tools:context=".Tela_editarCadastro">
+
+    <ImageView
+        android:layout_width="160dp"
+        android:layout_height="160dp"
+        android:contentDescription="Logo do sistema"
+        android:scaleType="fitCenter"
+        android:src="@drawable/logo" />
+
+    <TextView
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:layout_marginStart="25dp"
+        android:layout_marginTop="40dp"
+        android:layout_marginEnd="25dp"
+        android:text="Editar cadastro"
+        android:textColor="#202020"
+        android:textSize="26sp"
+        android:textStyle="bold" />
+
+    <TextView
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:layout_marginStart="25dp"
+        android:layout_marginEnd="25dp"
+        android:layout_marginTop="10dp"
+        android:text="Nome completo"
+        android:textColor="#202020"
+        android:textSize="16sp"/>
+
+    <EditText
+        android:id="@+id/edtNomeEditar"
+        android:layout_width="match_parent"
+        android:layout_marginStart="25dp"
+        android:layout_marginEnd="25dp"
+        android:layout_height="45dp"
+        android:hint="Digite seu nome completo"
+        android:padding="10dp"
+        android:singleLine="true"
+        android:textSize="16sp"/>
+
+    <TextView
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:layout_marginStart="25dp"
+        android:layout_marginEnd="25dp"
+        android:layout_marginTop="8dp"
+        android:text="Identificação institucional (SIAPE)"
+        android:textColor="#202020"
+        android:textSize="16sp"/>
+
+    <EditText
+        android:id="@+id/edtSiapeEditar"
+        android:layout_width="match_parent"
+        android:layout_marginStart="25dp"
+        android:layout_marginEnd="25dp"
+        android:layout_height="45dp"
+        android:hint="SIAPE"
+        android:inputType="number"
+        android:padding="10dp"
+        android:singleLine="true"
+        android:textSize="16sp"/>
+
+    <TextView
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:layout_marginStart="25dp"
+        android:layout_marginEnd="25dp"
+        android:layout_marginTop="8dp"
+        android:text="E-mail institucional"
+        android:textColor="#202020"
+        android:textSize="16sp"/>
+
+    <EditText
+        android:id="@+id/edtEmailEditar"
+        android:layout_width="match_parent"
+        android:layout_height="45dp"
+        android:layout_marginStart="25dp"
+        android:layout_marginEnd="25dp"
+        android:hint="nome@iffarroupilha.edu.br"
+        android:inputType="textEmailAddress"
+        android:padding="10dp"
+        android:singleLine="true"
+        android:textSize="16sp"/>
+
+    <TextView
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:layout_marginStart="25dp"
+        android:layout_marginEnd="25dp"
+        android:layout_marginTop="8dp"
+        android:text="Nova senha"
+        android:textColor="#202020"
+        android:textSize="16sp"/>
+
+    <EditText
+        android:id="@+id/edtNovaSenha"
+        android:layout_width="match_parent"
+        android:layout_marginStart="25dp"
+        android:layout_marginEnd="25dp"
+        android:layout_height="45dp"
+        android:hint="Digite a nova senha"
+        android:inputType="textPassword"
+        android:padding="10dp"
+        android:singleLine="true"
+        android:textSize="16sp"/>
+
+    <TextView
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:layout_marginStart="25dp"
+        android:layout_marginEnd="25dp"
+        android:layout_marginTop="8dp"
+        android:text="Confirmar nova senha"
+        android:textColor="#202020"
+        android:textSize="16sp"/>
+
+    <EditText
+        android:id="@+id/edtConfirmarSenha"
+        android:layout_width="match_parent"
+        android:layout_marginStart="25dp"
+        android:layout_marginEnd="25dp"
+        android:layout_height="45dp"
+        android:hint="Confirme sua senha"
+        android:inputType="textPassword"
+        android:padding="10dp"
+        android:singleLine="true"
+        android:textSize="16sp"/>
+
+    <Button
+        android:id="@+id/btSalvarAlteracao"
+        android:layout_width="332dp"
+        android:layout_height="50dp"
+        android:layout_marginTop="10dp"
+        android:backgroundTint="#1D74BF"
+        android:text="Salvar alterações"
+        android:textColor="#FFFFFF"
+        android:textSize="40px" />
+
+    <Button
+        android:id="@+id/btVoltarInicio"
+        android:layout_width="255dp"
+        android:layout_height="45dp"
+        android:layout_marginTop="8dp"
+        android:backgroundTint="#D9D9D9"
+        android:text="Voltar ao início"
+        android:textColor="#18379E"
+        android:textSize="16sp" />
+
+</LinearLayout>
